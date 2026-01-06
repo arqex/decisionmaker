@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Write",
+      "Edit",
+      "Bash(npm run:*)",
+      "Bash(bun run:*)",
+      "WebSearch",
+      "Bash(bun install:*)",
+      "Bash(timeout 5 bun run:*)"
+    ]
+  }
+}
